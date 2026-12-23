@@ -1,0 +1,13 @@
+version: 0.2
+phases:
+  install:
+    runtime-versions:
+      nodejs: 22
+  build:
+    commands:
+      - mkdir dist
+      - cp index.html dist/
+artifacts:
+  base-directory: dist
+  files:
+    - '**/*'
